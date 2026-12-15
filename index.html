@@ -6,7 +6,261 @@
 :root{--bg:#f4f7f5;--panel:#fff;--ink:#19312e;--muted:#73817c;--line:#e1e9e5;--accent:#147d6b;--soft:#e7f5f0;--shadow:0 16px 45px #153c2a12}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}body.dark{--bg:#111a19;--panel:#1c2927;--ink:#eef7f3;--muted:#a0b2ac;--line:#344440;--accent:#5fd0ae;--soft:#203d35;--shadow:0 16px 45px #0004;color-scheme:dark}button,input,textarea{font:inherit}button{cursor:pointer;color:inherit}.wrap{max-width:1080px;margin:auto;padding:20px 18px 64px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px}.brand{font-size:18px;font-weight:800;letter-spacing:-.04em}.brand span{color:var(--accent)}.quiet,.outline{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:10px 14px}.hero{text-align:center;padding:32px 0 18px}.eyebrow{text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800;color:var(--accent)}h1{font-size:clamp(30px,5vw,48px);line-height:1.05;letter-spacing:-.055em;margin:8px 0}.hero p{color:var(--muted);margin:8px 0 22px}.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:0 auto 24px}.chip{border:1px solid var(--line);background:var(--panel);color:var(--muted);border-radius:999px;padding:8px 12px;min-height:40px;font-size:13px}.chip.active{background:var(--soft);border-color:color-mix(in srgb,var(--chip) 48%,var(--line));color:var(--ink);font-weight:700}.chip i,.badge i{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--chip);margin-right:6px}.pick{width:142px;height:142px;border:0;border-radius:50%;color:white;background:radial-gradient(circle at 35% 25%,#52bda1,var(--accent) 68%,#126151);font-size:76px;font-weight:400;line-height:1;box-shadow:0 14px 35px #147d6b35,inset 0 2px 2px #ffffff55;animation:pulse 2.2s infinite}.pick:hover{transform:scale(1.04)}.pick:disabled{opacity:.55;animation:none;cursor:not-allowed}@keyframes pulse{50%{box-shadow:0 14px 45px #147d6b52,0 0 0 12px #147d6b0b,inset 0 2px 2px #ffffff55}}.hint{font-size:13px;color:var(--muted);margin-top:12px}.card{max-width:680px;margin:28px auto;background:var(--panel);border:1px solid var(--line);border-radius:24px;padding:clamp(22px,5vw,38px);box-shadow:var(--shadow);text-align:left;animation:rise .35s ease}@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}.badge{display:inline-flex;align-items:center;padding:6px 11px;border-radius:999px;background:var(--soft);font-size:12px;font-weight:800}.card h2{font-size:clamp(25px,4vw,38px);line-height:1.15;letter-spacing:-.04em;margin:18px 0 8px}.position{color:var(--muted);font-size:14px}.actions{display:flex;gap:10px;margin-top:24px}.primary{border:0;background:var(--accent);color:white;border-radius:12px;padding:13px 18px;font-weight:800;min-height:48px;flex:1}.secondary{border:1px solid var(--line);background:var(--panel);border-radius:12px;padding:12px 18px;font-weight:700;min-height:48px}.dash{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:34px 0}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;box-shadow:var(--shadow)}.panel h3{font-size:15px;margin:0 0 14px}.bigstat{font-size:29px;font-weight:800;letter-spacing:-.04em}.muted{color:var(--muted);font-size:13px}.progress{height:9px;background:var(--line);border-radius:999px;overflow:hidden;margin:12px 0 4px}.progress span{height:100%;display:block;background:var(--accent);border-radius:inherit;transition:width .3s}.subject-progress{max-height:260px;overflow:auto}.srow{margin:11px 0}.srowhead{display:flex;justify-content:space-between;gap:10px;font-size:12px}.srow .progress{height:6px;margin:5px 0 0}.streak{display:flex;align-items:center;gap:8px;margin-top:10px}.tools{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}.tools button{font-size:13px}.collapsible{margin-top:26px}.collapsible summary{cursor:pointer;font-weight:800;padding:16px 0}.search{width:100%;border:1px solid var(--line);background:var(--panel);color:var(--ink);border-radius:12px;padding:12px 14px;margin:0 0 14px}.group{margin:14px 0}.group h4{margin:10px 0;color:var(--muted);font-size:13px}.doneitem{display:flex;justify-content:space-between;align-items:center;gap:12px;border-top:1px solid var(--line);padding:10px 0;font-size:14px}.undo{border:0;background:var(--soft);color:var(--accent);border-radius:9px;padding:7px 10px;font-weight:700}.small{font-size:11px;color:var(--muted);margin-top:12px}.modal{position:fixed;inset:0;background:#07141099;display:none;align-items:center;justify-content:center;padding:18px;z-index:5}.modal.show{display:flex}.dialog{width:min(600px,100%);max-height:90vh;overflow:auto;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow)}.dialog h2{margin-top:0}.dialog textarea{width:100%;min-height:210px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;resize:vertical}.dialog-actions{display:flex;justify-content:flex-end;gap:9px;margin-top:14px}.confetti{position:fixed;z-index:8;top:-12px;width:8px;height:12px;animation:fall 1.2s ease-in forwards;pointer-events:none}@keyframes fall{to{transform:translateY(105vh) rotate(650deg);opacity:0}}.hidden{display:none!important}@media(max-width:700px){.dash{grid-template-columns:1fr}.wrap{padding-inline:14px}.hero{padding-top:26px}.actions{flex-direction:column}.pick{width:126px;height:126px;font-size:68px}.top{align-items:flex-start}.quiet{padding:9px 11px}}
 </style></head><body><main class="wrap"><header class="top"><div class="brand">Decode <span>a Topic</span></div><button class="quiet" id="themeBtn" aria-label="Toggle dark mode">☾ Dark</button></header><section class="hero"><div class="eyebrow">NEET PG · INI-CET 2027</div><h1>One topic at a time.</h1><p>Choose your subjects, then let chance pick what you study next.</p><div id="filters" class="filters"></div><button class="pick" id="pick" aria-label="Pick a random topic">?</button><div class="hint" id="hint">Tap to reveal your next topic</div><section class="card hidden" id="topicCard"><div class="badge" id="badge"></div><h2 id="topicName"></h2><div class="position" id="position"></div><div class="actions"><button class="primary" id="complete">Mark as Completed</button><button class="secondary" id="skip">Skip</button></div></section></section><section class="dash"><article class="panel"><h3>Overall progress</h3><div class="bigstat" id="overallText">0 / 0</div><div class="progress"><span id="overallBar"></span></div><div class="muted" id="percent">0% complete</div><div class="streak">🔥 <strong id="streak">0</strong><span class="muted">day study streak</span></div></article><article class="panel"><h3>By subject</h3><div class="subject-progress" id="subjectProgress"></div></article></section><div class="tools"><button class="outline" id="export">Export progress</button><button class="outline" id="importProgress">Import progress</button><button class="outline" id="importTopics">Import topics</button><button class="outline" id="reset">Reset all progress</button><input id="fileInput" type="file" accept="application/json,.json" hidden></div><details class="collapsible"><summary>Completed topics <span id="doneCount">(0)</span></summary><input class="search" id="search" type="search" placeholder="Search completed topics…"><div id="completedList"></div></details><p class="small" id="dataCount"></p></main><div class="modal" id="modal"><div class="dialog"><h2 id="dialogTitle"></h2><p class="muted" id="dialogHelp"></p><textarea id="dialogText" spellcheck="false"></textarea><div class="dialog-actions"><button class="secondary" id="cancelDialog">Cancel</button><button class="primary" id="saveDialog">Save</button></div></div></div>
 <script>
-const RAW_TOPICS = `### **ANATOMY**
+const RAW_TOPICS = `## MEDICINE (1-49)
+1. MI localization
+2. STEMI / NSTEMI management
+3. AFib / PSVT / VFib
+4. Heart block
+5. CHF - HFpEF vs HFrEF
+6. Infective Endocarditis
+7. Murmurs
+8. JVP
+9. SLE antibodies
+10. Epilepsy
+11. Meningitis - CSF findings
+12. TIA / Stroke management
+13. EDH / SDH / SAH
+14. Stroke localisation
+15. MS
+16. GBS
+17. Myasthenia gravis
+18. DKA / HHS
+19. DI / SIADH
+20. Cushing / Addison / Conn
+21. Pheochromocytoma
+22. MEN syndromes
+23. AKI / CKD
+24. ABG
+25. RTA
+26. Bartter / Gitelman / Liddle
+27. COPD - GOLD
+28. CAP
+29. Light criteria
+30. SAAG
+31. Viral hepatitis
+32. CLL / CML / ALL / AML / MM
+33. Cardiology - ECG, Echo, Valvular disease
+34. Neurology - Parkinson, Alzheimer, Neuropathy
+35. Endocrinology - Thyroid, Diabetes, Pituitary
+36. Nephrology - Nephrotic / Nephritic syndrome, Glomerulonephritis
+37. Pulmonology - Asthma, ILD, Pleural effusion, Pneumothorax
+38. Gastroenterology - IBD, Malabsorption, Cirrhosis, Portal hypertension
+39. Hematology - Anemia, Thrombocytopenia, DIC, Hemophilia
+40. Rheumatology - RA, SLE, Scleroderma, Vasculitis
+41. Infectious disease - TB, HIV, Malaria, Dengue
+42. Toxicology - OP poisoning, Paracetamol, Iron
+43. Electrolyte disorders - Na, K, Ca, Mg, Phosphate
+44. Acid-base disorders
+45. Oncological emergencies
+46. Shock - types and management
+47. Hypertension - JNC, Secondary causes
+48. Diabetes complications - Microvascular / Macrovascular
+49. Thyroid storm / Myxedema coma
+
+## SURGERY (1-48)
+1. Necrotising fasciitis
+2. Trauma
+3. Damage control surgery
+4. Burns
+5. Skin grafting
+6. Sutures
+7. Breast staging
+8. Thyroid cancers
+9. Frey syndrome / Ranula / Warthin
+10. Zenker
+11. Achalasia
+12. Barrett esophagus
+13. Ca stomach
+14. IHPS
+15. Intestinal obstruction
+16. Volvulus
+17. FAP / HNPCC
+18. Ca colon
+19. Appendicitis
+20. Hemorrhoids
+21. Fistula / Fissure
+22. Hernia
+23. Ca GB
+24. Bile duct injury
+25. Hydatid cyst
+26. HCC
+27. Pancreatic Ca
+28. Pancreatitis scores
+29. Renal stones
+30. ADPKD / ARPKD
+31. VUR
+32. Ca prostate
+33. Testicular torsion
+34. Fournier gangrene
+35. Ca penis
+36. Wound healing
+37. Surgical infections / Sterilization
+38. Shock in surgery
+39. Thyroid - Goitre, Thyroidectomy complications
+40. Parathyroid / Adrenal surgery
+41. Salivary gland tumors
+42. Oral cavity cancers
+43. Esophageal cancers / Varices
+44. Gastric outlet obstruction
+45. Colorectal cancers / Polyps
+46. Liver abscess / Cysts
+47. Biliary atresia / Choledochal cyst
+48. Urology - BPH, Ureteric stones, Bladder cancer
+
+## PSM (1-27)
+1. Analytical study designs
+2. RR / AR / PAR / Odds Ratio
+3. Bias / Confounder
+4. PQLI / HDI / MDPI
+5. Screening - Sensitivity / Specificity / PPV / NPV
+6. Demographic Transition
+7. Contraceptives
+8. MMR / NMR / U5MR
+9. Malnutrition
+10. National Programs - ICDS / PMJSY / Anaemia Mukt Bharat / NP-NCD / JSSK / JSY / PMJAY / PMSMA / SUMAN / RBSK / HBNC / IMNCI / TB / Leprosy / HIV
+11. Drinking water / Chlorination
+12. PHC / CHC / SC
+13. ASHA / ANM / MPW
+14. Disaster Management / Triage / BMW
+15. Biostatistics
+16. Sampling
+17. Epidemiology - Incidence, Prevalence, Epidemic curve
+18. Vaccines - Schedule, Cold chain, AEFI
+19. Nutrition - Vitamins, Protein-energy malnutrition, BMI
+20. Maternal and Child Health - ANC, PNC, IMNCI
+21. Health systems - Levels of prevention, Health planning
+22. Environment - Air / Water pollution, Ventilation
+23. Entomology - Vectors, Malaria, Dengue
+24. Occupational health
+25. Demography - Census, Fertility rates
+26. Communicable diseases - Surveillance, Isolation
+27. Non-communicable diseases - Screening programs
+
+## OBGYN & PEDIATRICS (1-36)
+1. Ureter relation / Ligaments
+2. Hysterectomy complications
+3. Menstrual cycle - LH / FSH / Estrogen / Progesterone
+4. PCOM
+5. AUB
+6. Ca Cervix screening
+7. Ca Endometrium staging
+8. Ovarian tumors
+9. Adenomyosis / Endometriosis / Fibroid
+10. Uterus prolapse
+11. Contraception
+12. Hypertension in pregnancy - Pre-eclampsia / Eclampsia
+13. GDM
+14. APH - Placenta previa / Abruptio
+15. PPH
+16. Rh isoimmunization
+17. Preterm labor
+18. Ectopic pregnancy
+19. PROM / PPROM
+20. Twin pregnancy
+21. Fetal distress / IUGR
+22. Normal labour - Stages, Partogram
+23. Operative delivery - Forceps, Vacuum, C-section
+24. Neonatology - APGAR, RDS, Jaundice, Sepsis
+25. Developmental milestones
+26. Growth - Growth charts, Failure to thrive
+27. Immunization - Pediatric schedule
+28. Pediatric infections - Measles, Mumps, Rubella, Diphtheria
+29. Congenital heart disease - ASD / VSD / PDA / TOF
+30. Pediatric nephrology - Nephrotic syndrome, Wilms tumor
+31. Pediatric neurology - Febrile seizures, Cerebral palsy
+32. Infertility - Causes, ART
+33. Endometriosis / PCOS management
+34. Pelvic inflammatory disease
+35. Molar pregnancy / GTN
+36. Abortion / MTP Act
+
+## PATHOLOGY (1-19)
+1. Cell injury - Reversible / Irreversible, Necrosis / Apoptosis
+2. Inflammation - Acute / Chronic, Mediators
+3. Immunodeficiency - Primary / Secondary
+4. Vasculitis - Large / Medium / Small vessel
+5. Organ-specific cancers - Lung, Breast, Colon, Thyroid
+6. Hematology - Anemia classification, Leukemia
+7. Stains - Special stains, IHC markers
+8. Neoplasia - Benign vs Malignant, Metastasis, Tumor markers
+9. Hemodynamics - Thrombosis, Embolism, Infarction, Shock
+10. Genetic disorders - Down, Turner, Klinefelter
+11. Amyloidosis
+12. Wound healing / Repair
+13. Edema / Congestion
+14. Autoimmune diseases
+15. Pathology of Kidney - Glomerulonephritis
+16. Pathology of Liver - Hepatitis, Cirrhosis
+17. Pathology of Lung - COPD, Pneumonia, TB
+18. Pathology of Heart - MI, RHD, Cardiomyopathy
+19. Pathology of CNS - Tumors, Infections
+
+## MICROBIOLOGY (1-8+)
+1. Bacteriology - Gram +ve / Gram -ve, Staph, Strep, E. coli, Salmonella, Shigella, Vibrio
+2. Virology - HIV, Hepatitis viruses, Herpes, Dengue, Rabies, Corona
+3. Mycology - Candida, Aspergillus, Mucor, Dermatophytes
+4. Parasitology - Malaria, Leishmania, Entamoeba, Helminths
+5. Stains - Gram, ZN, Special stains
+6. Culture media - Selective, Differential, Enriched
+7. Sterilization / Disinfection
+8. Immunology - Hypersensitivity, Vaccines, Serology
+
+## BIOCHEMISTRY (1-22)
+1. Metabolic pathways - Glycolysis, TCA, Gluconeogenesis
+2. Urea cycle
+3. ETC inhibitors
+4. Lysosomal storage diseases
+5. Vitamins - Fat soluble / Water soluble, Deficiency
+6. PKU
+7. Amino acid metabolism - Maple syrup, Alkaptonuria
+8. Lipid metabolism - Cholesterol, Lipoproteins, Ketone bodies
+9. Nucleotide metabolism - Gout, Lesch-Nyhan
+10. Enzymes - Kinetics, Inhibition, Isoenzymes
+11. Hormones - Insulin, Glucagon, Thyroid hormones
+12. Hemoglobin - Structure, Hemoglobinopathies, Thalassemia
+13. Porphyria
+14. Minerals - Iron, Calcium, Zinc
+15. Acid-base / ABG biochemistry
+16. DNA / RNA - Replication, Transcription, Translation
+17. Molecular biology - PCR, Blotting, Mutations
+18. Cancer biochemistry - Oncogenes, Tumor suppressors
+19. Liver function tests / Kidney function tests
+20. Diabetes biochemistry - HbA1c, Glycogen storage diseases
+21. Inborn errors of metabolism
+22. Nutrition biochemistry - PEM, Obesity
+
+## PHYSIOLOGY (1-29)
+1. Control systems - Feedback, Homeostasis
+2. Nerve fibers - Classification, Conduction
+3. Synaptic transmission
+4. EEG
+5. Respiration - Lung volumes, Diffusion, Hypoxia, O2-Hb curve
+6. Renal physiology - GFR, Tubular function, Countercurrent
+7. Hormone receptors - GPCR, Nuclear receptors
+8. Cardiac physiology - Cardiac cycle, Cardiac output, ECG
+9. Blood - RBC, WBC, Platelets, Clotting, Blood groups
+10. Muscle physiology - Skeletal, Smooth, Cardiac
+11. CNS physiology - Sensory, Motor, Cerebellum, Basal ganglia
+12. Autonomic nervous system
+13. Endocrine physiology - Pituitary, Thyroid, Adrenal, Pancreas
+14. GI physiology - Digestion, Absorption, Motility
+15. Reproductive physiology - Menstrual cycle, Spermatogenesis
+16. Temperature regulation
+17. Acid-base physiology
+18. Exercise physiology
+19. Sleep physiology
+20. Vision / Hearing physiology
+21. Action potential / Resting membrane potential
+22. Neuromuscular junction
+23. Reflexes
+24. CSF / Blood-brain barrier
+25. Renin-angiotensin system
+26. Calcium homeostasis
+27. Glucose homeostasis
+28. Pulmonary circulation
+29. Coronary circulation
+
+### **ANATOMY**
 1. Embryology - Transverse section in 3rd week
 2. ⁠Pharyngeal cleft, arch & derivatives 
 3. ⁠Arch arteries 
